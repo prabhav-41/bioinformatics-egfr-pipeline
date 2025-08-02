@@ -1,0 +1,7 @@
+# Ignore data, reference, and results directories
+data/
+reference/
+results/
+
+# Ignore SRA download cache
+ncbi/
